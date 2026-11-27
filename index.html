@@ -125,6 +125,7 @@
     footer { padding:24px 0 36px; border-top:1px solid var(--line); color:var(--subtle); font-size:11px; letter-spacing:.04em; }
     footer .shell { display:flex; justify-content:space-between; gap:20px; }
     .mobile-download { display:none; }
+    .print-contact { display:none; }
     @media (max-width:850px) {
       .shell { width:min(100% - 40px,var(--max)); }
       .nav { gap:14px; }
@@ -212,6 +213,33 @@
       .contact-panel h2 { font-size:16pt; }
       .contact-panel p,.contact-links a { color:#333; }
       footer { padding:10px 0; }
+      @page { size:A4; margin:14mm 14mm 12mm; }
+      .hero::after { display:none; }
+      .eyebrow { font-size:8pt; }
+      .profile-copy { color:#222; margin-top:8px; }
+      .profile-copy strong { color:#111; }
+      .section-kicker { font-size:9pt; }
+      .section-title small { font-size:7.5pt; }
+      .date { font-size:9.5pt; }
+      .current { color:#c52d36; background:#fff; }
+      .contact-links { margin-top:8px; }
+      .contact-links a { font-size:9pt; }
+      footer .shell { font-size:8pt; }
+      body { line-height:1.4; }
+      .intro, .profile-copy { line-height:1.5; }
+      .section { padding-bottom:12px; }
+      .section-head { margin-bottom:6px; row-gap:4px; }
+      .experience-item { padding:7px 0; }
+      .company { margin:2px 0 4px; }
+      .details { gap:1px 18px; }
+      .skill-card ul { gap:3px; }
+      .contact-panel p { display:none; }
+      .print-contact { display:block; margin:6px 0 0; font-size:9pt; color:#111; font-weight:600; }
+      #contacto, footer { display:none!important; }
+      .hero .intro { display:none; }
+      .education-card { padding:8px 10px; }
+      .edu-title { margin:5px 0 2px; }
+      .skill-card h3 { margin:4px 0 5px; }
     }
   </style>
 </head>
@@ -236,17 +264,13 @@
         <h1>Leandro <span>Espinosa.</span></h1>
         <p class="role">Instructor de Musculación <b>·</b> Personal Trainer</p>
         <p class="intro">Más de cinco años de experiencia trabajando full time en salón. Enfoque en la corrección técnica, la planificación de rutinas y el acompañamiento de cada alumno.</p>
+        <p class="print-contact">elesfit@gmail.com · 11 6912-8457 · @elesfit.ar</p>
         <div class="hero-actions">
           <a class="button button-primary" href="cv-leandro-espinosa.pdf" download>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>
             Descargar currículum
           </a>
           <a class="button" href="#experiencia">Ver trayectoria <span aria-hidden="true">↘</span></a>
-        </div>
-        <div class="hero-meta" aria-label="Resumen profesional">
-          <div class="meta-item"><strong>5+</strong><span>Años de experiencia</span></div>
-          <div class="meta-item"><strong>03</strong><span>Experiencias laborales</span></div>
-          <div class="meta-item"><strong>2021</strong><span>Inicio de trayectoria</span></div>
         </div>
       </div>
       <div class="portrait-wrap">
