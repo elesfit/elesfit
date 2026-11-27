@@ -108,6 +108,13 @@
     .edu-year { color:var(--red); font:500 27px/1 "Oswald",sans-serif; }
     .edu-title { margin:20px 0 6px; font:500 19px/1.2 "Oswald",sans-serif; text-transform:uppercase; }
     .edu-place { color:var(--muted); font-size:12px; }
+    .achievements { display:grid; grid-template-columns:repeat(6,1fr); gap:12px; }
+    .achievement { grid-column:span 2; }
+    .achievement:nth-child(n+4) { grid-column:span 3; }
+    .achievement { padding:22px; background:var(--surface); border:1px solid var(--line); }
+    .ach-value { color:#fff; font:500 30px/1.05 "Oswald",sans-serif; text-transform:uppercase; }
+    .achievement:nth-child(-n+3) .ach-value { color:var(--red); font-size:38px; }
+    .achievement p { margin:10px 0 0; color:var(--muted); font-size:13.5px; line-height:1.6; }
     .skills-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:12px; }
     .skill-card { padding:25px; background:var(--surface); border:1px solid var(--line); }
     .skill-number { color:var(--red); font:500 13px/1 "Oswald",sans-serif; letter-spacing:.12em; }
@@ -172,6 +179,12 @@
       .education-card { min-height:145px; }
       .edu-title { margin-top:15px; }
       .skills-grid { grid-template-columns:1fr; }
+      .achievements { grid-template-columns:1fr 1fr; gap:10px; }
+      .achievement, .achievement:nth-child(n+4) { grid-column:auto; }
+      .achievement { padding:16px; }
+      .ach-value { font-size:22px; }
+      .achievement:nth-child(-n+3) .ach-value { font-size:30px; }
+      .achievement:last-child { grid-column:1/-1; }
       .skill-card { padding:21px; }
       .contact-panel { grid-template-columns:1fr; padding:24px 20px; gap:22px; }
       .contact-cta { width:100%; }
@@ -234,6 +247,11 @@
       .details { gap:1px 18px; }
       .skill-card ul { gap:3px; }
       .contact-panel p { display:none; }
+      .achievements { gap:5px; }
+      .achievement { padding:7px 9px; border:1px solid #ddd; }
+      .ach-value, .achievement:nth-child(-n+3) .ach-value { font-size:12pt; color:#111; }
+      .achievement:nth-child(-n+3) .ach-value { color:#c52d36; }
+      .achievement p { font-size:8.5pt; color:#333; margin-top:3px; line-height:1.35; }
       .print-contact { display:block; margin:6px 0 0; font-size:9pt; color:#111; font-weight:600; }
       #contacto, footer { display:none!important; }
       .hero .intro { display:none; }
@@ -249,6 +267,7 @@
       <a class="brand" href="#inicio" aria-label="ELESFIT, inicio"><i class="brand-mark"></i><span>ELESFIT</span><span>CURRÍCULUM</span></a>
       <nav class="nav" aria-label="Navegación principal">
         <a href="#perfil">Perfil</a>
+        <a href="#logros">Logros</a>
         <a href="#experiencia">Experiencia</a>
         <a href="#formacion">Formación</a>
         <a href="#competencias">Competencias</a>
@@ -290,12 +309,34 @@
       </div>
     </section>
 
+    <section class="section" id="logros">
+      <div class="section-head">
+        <div class="section-kicker">02 / Logros</div>
+        <h2 class="section-title">Logros <small>Resultados de mi trabajo</small></h2>
+      </div>
+      <div class="achievements">
+        <article class="achievement"><div class="ach-value">50+</div><p>Alumnos acompañados con ELESFIT desde agosto de 2024.</p></article>
+        <article class="achievement"><div class="ach-value">12</div><p>Alumnos activos en la actualidad.</p></article>
+        <article class="achievement"><div class="ach-value">+1 año</div><p>Permanencia de alumnos de 3 meses a más de un año; algunos continúan desde el inicio.</p></article>
+        <article class="achievement"><div class="ach-value">Post-lesión</div><p>Plan de entrenamiento para un alumno tras una operación de rodilla, con alta médica.</p></article>
+        <article class="achievement"><div class="ach-value">Salón a cargo</div><p>Responsable del salón en mi primer trabajo: apertura, cierre, caja y funcionamiento diario.</p></article>
+      </div>
+    </section>
+
     <section class="section" id="experiencia">
       <div class="section-head">
-        <div class="section-kicker">02 / Trayectoria</div>
+        <div class="section-kicker">03 / Trayectoria</div>
         <h2 class="section-title">Experiencia laboral <small>Recorrido profesional</small></h2>
       </div>
       <div class="experience-list">
+        <article class="experience-item">
+          <div class="date">AGO 2024 — ACTUALIDAD</div>
+          <div>
+            <h3 class="job-title">Entrenador Personal Independiente <span class="current">Actual</span></h3>
+            <p class="company">ELESFIT · Online y presencial</p>
+            <ul class="details"><li>Planificación personalizada según objetivo, nivel y tiempo disponible.</li><li>Seguimiento con registro de cargas, RIR, adherencia y medidas (app PLANNI).</li><li>Corrección técnica y ajustes del plan según la evolución de cada alumno.</li></ul>
+          </div>
+        </article>
         <article class="experience-item">
           <div class="date">FEB 2024 — ACTUALIDAD</div>
           <div>
@@ -317,7 +358,7 @@
           <div>
             <h3 class="job-title">Instructor de Musculación</h3>
             <p class="company">Apo Gimnasio</p>
-            <ul class="details"><li>Atención al cliente y rutinas personalizadas.</li><li>Apertura, cierre, gestión de caja y asesoramiento post-entrenamiento.</li></ul>
+            <ul class="details"><li>A cargo del salón: apertura, cierre, gestión de caja y funcionamiento diario.</li><li>Atención al cliente, rutinas personalizadas y asesoramiento post-entrenamiento.</li></ul>
           </div>
         </article>
       </div>
@@ -325,7 +366,7 @@
 
     <section class="section" id="formacion">
       <div class="section-head">
-        <div class="section-kicker">03 / Formación</div>
+        <div class="section-kicker">04 / Formación</div>
         <h2 class="section-title">Formación y certificaciones <small>Estudios realizados</small></h2>
       </div>
       <div class="education-grid">
@@ -346,7 +387,7 @@
 
     <section class="section" id="competencias">
       <div class="section-head">
-        <div class="section-kicker">04 / Capacidades</div>
+        <div class="section-kicker">05 / Capacidades</div>
         <h2 class="section-title">Competencias <small>Herramientas para el trabajo diario</small></h2>
       </div>
       <div class="skills-grid">
@@ -357,7 +398,7 @@
             <li>Evaluación física.</li>
             <li>Diseño de rutinas según nivel y objetivo.</li>
             <li>Corrección técnica y postural.</li>
-            <li>Seguimiento de progresos.</li>
+            <li>Seguimiento de progresos con registro de cargas y RIR.</li>
             <li>Entrenamiento funcional y HIIT.</li>
           </ul>
         </article>
@@ -378,7 +419,7 @@
     <section class="section" id="contacto">
       <div class="contact-panel">
         <div>
-          <div class="section-kicker">05 / Contacto</div>
+          <div class="section-kicker">06 / Contacto</div>
           <h2>Conversemos.</h2>
           <p>Disponible para ampliar información y coordinar una entrevista.</p>
           <div class="contact-links">
